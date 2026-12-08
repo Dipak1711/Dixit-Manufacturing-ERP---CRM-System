@@ -19,12 +19,13 @@ import DealerPortal from "./pages/DealerPortal";
 import Dispatch from "./pages/Dispatch";
 import RnD from "./pages/RnD";
 import Status from "./pages/Status";
+import Settings from "./pages/Settings";
 
 const PAGES: Record<string, ReactElement> = {
   "/": <Dashboard />, "/quotations": <Quotations />, "/sales-orders": <SalesOrders />, "/purchase": <Purchase />,
   "/inventory": <Inventory />, "/production": <Production />, "/customers": <Customers />, "/complaints": <Complaints />,
   "/warranty": <Warranty />, "/hr": <HR />, "/activity": <ActivityMonitor />, "/messages": <Messages />,
-  "/dealers": <Dealers />, "/dealer-portal": <DealerPortal />, "/dispatch": <Dispatch />, "/rnd": <RnD />, "/status": <Status />,
+  "/dealers": <Dealers />, "/dealer-portal": <DealerPortal />, "/dispatch": <Dispatch />, "/rnd": <RnD />, "/status": <Status />, "/settings": <Settings />,
 };
 
 export function App() {
